@@ -20046,5 +20046,21 @@
     "winner_count": 16,
     "first_prize": 1681434985,
     "total_sell_amount": 115131506000
+  },
+  {
+    "round": 1254,
+    "date": "20261212",
+    "numbers": [
+      24,
+      33,
+      36,
+      39,
+      41,
+      43
+    ],
+    "bonus": 23,
+    "winner_count": 20,
+    "first_prize": 1465062394,
+    "total_sell_amount": 118150581000
   }
 ]
