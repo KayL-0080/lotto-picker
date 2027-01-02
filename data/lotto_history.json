@@ -20094,5 +20094,21 @@
     "winner_count": 15,
     "first_prize": 2011547200,
     "total_sell_amount": 123779558000
+  },
+  {
+    "round": 1257,
+    "date": "20270102",
+    "numbers": [
+      3,
+      6,
+      15,
+      25,
+      35,
+      42
+    ],
+    "bonus": 21,
+    "winner_count": 10,
+    "first_prize": 3171148650,
+    "total_sell_amount": 133558274000
   }
 ]
